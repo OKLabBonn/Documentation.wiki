@@ -1,5 +1,3 @@
-_[Zurück zur Ideenliste][ideen]_
-
 | Idee | Sportmöglichkeiten in Bonn |
 |:---|:---|
 | Autor | Damian Paderta (@paderta) |
