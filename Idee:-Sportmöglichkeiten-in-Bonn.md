@@ -16,4 +16,4 @@ Dazu brauchen wir (ganz grob)
 * Daten aller Trimm-Dich-Fit-Pfade oder populäre Laufstrecken in Bonn
 *...
 
-<br/>Hier verbergen sich Teile der Daten: [Suche aller Vereine der Stadt Bonn ](http://www2.bonn.de/vereine/) |
+<br/>Hier verbergen sich Teile der Daten: [Suche aller Vereine der Stadt Bonn ](http://www2.bonn.de/vereine/) |_[Zurück zur Ideenliste][ideen]_
