@@ -1,4 +1,6 @@
-# Willkommen im Doku-Wiki des OK Labs Bonn
+# Doku-Wiki des OK Labs Bonn
+
+Willkommen im Doku-Wiki des OK Labs Bonn! :smile: 
 
 Auf diesen Wiki-Seiten dokumentieren wir unsere Arbeit. Dazu gehören:
 - Die [Projektübersicht][projekte]
