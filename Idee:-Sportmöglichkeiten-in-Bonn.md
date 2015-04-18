@@ -2,7 +2,7 @@ _[Zurück zur Ideenliste][ideen]_
 
 | Idee | Sportmöglichkeiten in Bonn |
 |:---|:---|
-| Autor | Damian Paderta ([@paderta][at]) |
+| Autor | Damian Paderta (@paderta) |
 | Zusammenfassung | Übersicht über alle Möglichkeiten in Bonn Sport zu treiben | 
 | Beschreibung | Dargestellt werden alle Spots und Strecken auf einer Möglichkeiten die weitesgehend mit dem Thema Sport zu tun haben -  Adressen, Orte und Strecken in Bonn.
 Mögliche Zielgruppe generell Sportinteressierte, Personen die bestimmte Sportarten suchen, 
