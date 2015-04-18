@@ -12,6 +12,7 @@ Die Liste ist (bisher) in keiner speziellen Reihenfolge und neue Ideen werden er
 - [Wasserqualität](https://github.com/OKLabBonn/Documentation/wiki/Idee:-Wasserqualität)
 - [Behindertengerechte ÖPNV Stationen (“Access Map”)](https://github.com/OKLabBonn/Documentation/wiki/Idee:-Behindertengerechte-ÖPNV-Stationen-visualisieren)
 - [Aufzug-Status](https://github.com/OKLabBonn/Documentation/wiki/Idee:-Aufzug-Status)
+- [Sportmöglichkeiten-in-Bonn](https://github.com/OKLabBonn/Documentation/wiki/Idee:-Sportm%C3%B6glichkeiten-in-Bonn)https://github.com/OKLabBonn/Documentation/wiki/Idee:-Sportm%C3%B6glichkeiten-in-Bonn
 
 --- 
 
