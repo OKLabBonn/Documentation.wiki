@@ -4,7 +4,7 @@ Hier dokumentieren wir unsere Ideen für Projekte/Apps/Webseiten/Hardware/...
 Die Liste ist (bisher) in keiner speziellen Reihenfolge und neue Ideen werden erstmal unten angehangen.
 
 - [Liste der Einwohnermeldeämter](https://github.com/OKLabBonn/Documentation/wiki/Idee:-Liste-der-Einwohnermeldeämter)
-- [Auswertungen der Bonner Blogosphäre]()
+- [Auswertungen der Bonner Blogosphäre](https://github.com/OKLabBonn/Documentation/wiki/Idee:-Auswertungen-der-Bonner-Blogosphäre)
 - [Defibrillatoren in Bonn]()
 - [Hochwasserstände]()
 - [Mietspiegel]()
