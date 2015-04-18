@@ -5,8 +5,8 @@ Die Liste ist (bisher) in keiner speziellen Reihenfolge und neue Ideen werden er
 
 - [Liste der Einwohnermeldeämter](https://github.com/OKLabBonn/Documentation/wiki/Idee:-Liste-der-Einwohnermeldeämter)
 - [Auswertungen der Bonner Blogosphäre](https://github.com/OKLabBonn/Documentation/wiki/Idee:-Auswertungen-der-Bonner-Blogosphäre)
-- [Defibrillatoren in Bonn]()
-- [Hochwasserstände]()
+- [Defibrillatoren in Bonn](https://github.com/OKLabBonn/Documentation/wiki/Idee:-Defibrillatoren-in-Bonn)
+- [Hochwasserstände](https://github.com/OKLabBonn/Documentation/wiki/Idee:-Hochwasserstände)
 - [Mietspiegel]()
 - [Luftqualität]()
 - [Wasserqualität]()
@@ -18,23 +18,6 @@ Die Liste ist (bisher) in keiner speziellen Reihenfolge und neue Ideen werden er
 Eins noch: keine Angst, den eigenen Namen bei einer Idee als Autor einzutragen! Das heißt nicht automatisch, dass derjenige das dann auch umsetzen muss! Ideen darf ja jeder haben, auch wer nicht programmieren kann oder es kann, aber keine Zeit hat. Wir wollen hier im Dokument einfach mal ALLES sammeln, was wir ggfs. umsetzen könnten. Auch “kritische” Ideen, die zu (politischen) Diskussionen führen könnten sind erlaubt. Auch Dinge, von denen man heute sagen müsste “geht nicht” sind erlaubt – vielleicht sind sie ja morgen machbar!?
 
 ---
-
-Auswertungen der Bonner Blogosphäre
-Autor: Sascha Foerster (@Sascha_Foerster)
-Zusammenfassung: Bonner Blogs für die Bonner Bürger auswerten, visualisieren,...
-Beschreibung: Wo wir bei Ideen sind, wollte ich noch eine Idee beisteuern und habe gerade erste Experimente gemacht: Bei BonnerBlogs.de werden jetzt 500 Blogs aus Bonn und Umgebung aggregiert. Diese haben im letzten Jahr seit bestehen des Aggregators über 18000 Artikel publiziert, ca. 50 am Tag.In der SQL-Datenbank liegen Kopien davon, zusätzlich auch Auswertungen über die Reichweite in den sozialen Medien. Damit lassen sich bestimmt tolle inhaltliche Auswertungen und Visualisierungen basteln, auch wenn es keine wirklich “offenen Daten” sind.
-
-
-Defibrillatoren in Bonn
-Autor: Stefan Wolfrum (@metawops)
-Zusammenfassung: Geographisches Verzeichnis aller in Bonn öffentlich zugänglichen Defibrillatoren
-Beschreibung: Analog zu Köln: Defibrillatoren in Köln
-
-
-Hochwasserstände
-Autor: Stefan Wolfrum (@metawops)
-Zusammenfassung: Historische und aktuelle (und vorhersagende) Hochwasserstände für Bonn
-Beschreibung: …
 
 
 Mietspiegel
