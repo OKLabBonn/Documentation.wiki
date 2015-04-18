@@ -1,17 +1,23 @@
-## Ideen für Apps des OK Labs Bonn
+## Ideen für Projekte des OK Labs Bonn
 
-- Liste der Einwohnermeldeämter
+Hier dokumentieren wir unsere Ideen für Projekte/Apps/Webseiten/Hardware/...
+Die Liste ist (bisher) in keiner speziellen Reihenfolge und neue Ideen werden erstmal unten angehangen.
+
+- [Liste der Einwohnermeldeämter](https://github.com/OKLabBonn/Documentation/wiki/Idee:-Liste-der-Einwohnermeldeämter)
+- [Auswertungen der Bonner Blogosphäre]()
+- [Defibrillatoren in Bonn]()
+- [Hochwasserstände]()
+- [Mietspiegel]()
+- [Luftqualität]()
+- [Wasserqualität]()
+- [Behindertengerechte ÖPNV Stationen (“Access Map”)]()
+- [Aufzug-Status]()
+
+--- 
 
 Eins noch: keine Angst, den eigenen Namen bei einer Idee als Autor einzutragen! Das heißt nicht automatisch, dass derjenige das dann auch umsetzen muss! Ideen darf ja jeder haben, auch wer nicht programmieren kann oder es kann, aber keine Zeit hat. Wir wollen hier im Dokument einfach mal ALLES sammeln, was wir ggfs. umsetzen könnten. Auch “kritische” Ideen, die zu (politischen) Diskussionen führen könnten sind erlaubt. Auch Dinge, von denen man heute sagen müsste “geht nicht” sind erlaubt – vielleicht sind sie ja morgen machbar!?
 
-
-### Liste der Einwohnermeldeämter 
-Autor: Sascha Foerster (@Sascha_Foerster)
-Zusammenfassung: Es gibt (noch) keine vollständige Liste der Einwohnermeldeämter in Deutschland
-Beschreibung: 
-Ich habe ja schon mal angefangen eine Liste der Einwohnermeldeämter in Deutschland zu erstellen. Ich brauche die für mein Promotionsprojekt, habe schon 700 von ca. 4-6000 Einwohnermeldeämter gesammelt und eben auch einen Crowdsourcing-Ansatz begonnen. Die Resonanz war super, innerhalb von wenigen Tagen kamen über 150 weitere Adressen dazu. Leider war das Interface über Google Docs sehr schlecht gewählt. Ziel wäre es für mich: 1. eine vollständige Liste der Einwohnermeldeämter zu haben, die über ein Onlineportal aktualisiert und per API genutzt werden kann. 2 Zweiter Schritt wäre dann eine Adress-Aktualisierungsdatenbank zu bauen: ich werfe historische Adressen rein und bekomme Briefe an die passenden EInwohnermeldeämter heraus, vielleicht sogar direkt an die digitalen Schnittstellen, wenn die vorhanden sind. Dabei gibt es natürlich auch ethische und datenschutztechnische Fragen zu beachten: bestenfalls kommen die eigenen Server nie dazu, die Adressdaten zu speichern sondern vergleichen lokal die Adresse mit der Datenbank der Einwohnermeldeämter und spucken das passende aus. Mehr Infos:
-http://saschafoerster.de/2014/08/liste-der-einwohnermeldeaemter-deutschland-crowdsourcen/
-
+---
 
 Auswertungen der Bonner Blogosphäre
 Autor: Sascha Foerster (@Sascha_Foerster)
@@ -62,4 +68,3 @@ Zusammenfassung: Übersicht über den Funktions-Status von Aufzügen an DB- und 
 Beschreibung: Wichtig für Rollstuhlfahrer! Die Auskünfte der Hotlines von DB und VRS, bei denen der Status bisher abgefragt werden kann, sind offenbar nicht 100%ig zuverlässig. Idee wäre, eine kostengünstige Hardware zu entwerfen und in Zusammenarbeit mit den betroffenen Unternehmen an den Aufzügen zu installieren. Diese Hardware müsste im Netz sein und könnte den über einen Sensor abgelesenen Status des Aufzugs melden. Dazu eine kleine Web-Oberfläche, die die Status der Aufzüge anzeigt und fertig.
 Kritisch natürlich: was kostet die Hardware? Ist vor Ort Internet-Zugang für die Hardware? Wie leicht lässt sie sich montieren, so dass sie geschützt (vor Witterung, Vandalismus etc.)? Und vor allem: wie genau kann man elektronisch 100% zuverlässig ermitteln, dass ein Aufzug funktionstüchtig ist? Wie viele Haltestellen wären das überhaupt? Haben wir darüber (offene) Daten? ;)
 Denke, hier müsste man mal Kontakt mit DB/VRS aufnehmen.
-
