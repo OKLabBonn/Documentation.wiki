@@ -10,7 +10,7 @@ Die Liste ist (bisher) in keiner speziellen Reihenfolge und neue Ideen werden er
 - [Mietspiegel](https://github.com/OKLabBonn/Documentation/wiki/Idee:-Mietspiegel)
 - [Luftqualität](https://github.com/OKLabBonn/Documentation/wiki/Idee:-Luftqualität)
 - [Wasserqualität](https://github.com/OKLabBonn/Documentation/wiki/Idee:-Wasserqualität)
-- [Behindertengerechte ÖPNV Stationen (“Access Map”)](https://github.com/OKLabBonn/Documentation/wiki/Behindertengerechte-ÖPNV-Stationen-visualisieren)
+- [Behindertengerechte ÖPNV Stationen (“Access Map”)](https://github.com/OKLabBonn/Documentation/wiki/Idee:-Behindertengerechte-ÖPNV-Stationen-visualisieren)
 - [Aufzug-Status](https://github.com/OKLabBonn/Documentation/wiki/Idee:-Aufzug-Status)
 
 --- 
