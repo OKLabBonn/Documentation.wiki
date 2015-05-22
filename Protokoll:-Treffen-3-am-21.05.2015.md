@@ -31,7 +31,7 @@
 
 ## Tools und Quellen
 - Icon-Bibliothek mit Vektorgrafiken: [NounProject](https://thenounproject.com) (Teilweise CC oder Public Domain)
-- Open-Source-Software um Vektorgrafiken (z.B. für Icons) zu zeichnen: https://inkscape.org/de/
+- Open-Source-Software um Vektorgrafiken (z.B. für Icons) zu zeichnen: [Inkscape](https://inkscape.org/)
 - Daten von Websites scrapen: [Forum von DDJ.dach](http://ddjdach.de)
 
 ## Datenwünsche
