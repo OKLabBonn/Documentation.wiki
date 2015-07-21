@@ -16,6 +16,7 @@ Mögliche OSM Datensätze
  * [Apotheken](http://overpass-api.de/api/interpreter?data=[out:json][timeout:90];area[name="Bonn"][admin_level]->.a;(node(area.a)["amenity"="pharmacy"];);(._;>;);out;) - bereits im [OpenData Portal](http://opendata.bonn.de/dataset/apotheken) der Stadt Bonn
  * [Defibrillator](http://overpass-api.de/api/interpreter?data=[out:json][timeout:90];area[name="Bonn"][admin_level]->.a;(node(area.a)["emergency"="defibrillator"];node(area.a)["emergency"="aed"];node(area.a)["medical"="aed"];);(._;>;);out;)
  * [Hundekotbeutelspender](http://overpass-api.de/api/interpreter?data=[out:json][timeout:90];area[name="Bonn"][admin_level]->.a;(node(area.a)["amenity"="vending_machine"]["vending"="excrement_bags"];node(area.a)["amenity"="waste_basket"]["waste"="dog_excrement"];);(._;>;);out;)
+ * [Spielplätze](http://overpass-api.de/api/interpreter?data=[out:json][timeout:90];area[name="Bonn"][admin_level]->.a;(node(area.a)["leisure"="playground"];);(area(area.a)["leisure"="playground"];);(._;>;);out;)
  * (Park-)Bänke
 
 Information
@@ -33,5 +34,7 @@ http://overpass-api.de/api/interpreter?data=[out:json][timeout:90];area[name="Bo
 http://overpass-api.de/api/interpreter?data=[out:json][timeout:90];area[name="Bonn"][admin_level]->.a;(node(area.a)["emergency"="defibrillator"];node(area.a)["emergency"="aed"];node(area.a)["medical"="aed"];);(._;>;);out;
 
 http://overpass-api.de/api/interpreter?data=[out:json][timeout:90];area[name="Bonn"][admin_level]->.a;(node(area.a)["amenity"="vending_machine"]["vending"="excrement_bags"];node(area.a)["amenity"="waste_basket"]["waste"="dog_excrement"];);(._;>;);out;
+
+http://overpass-api.de/api/interpreter?data=[out:json][timeout:90];area[name="Bonn"][admin_level]->.a;(node(area.a)["leisure"="playground"];);(area(area.a)["leisure"="playground"];);(._;>;);out;
 ```
 
